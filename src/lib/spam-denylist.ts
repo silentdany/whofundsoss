@@ -14,8 +14,8 @@ import { slugEquivalents } from "@/lib/slug-aliases";
  *
  * Reviewed and NOT listed: cryptonewsz (crypto news), cryptomoonpress (crypto news), crypto-tracker (crypto tool), seolead (unclear business), buycheaprdp (RDP hosting), hashtags-for-likes (hashtag tool), open-apk-file (file utility), upgrow (growth agency), redreply (Reddit marketing SaaS; not clearly spam), sxl-cn (Strikingly / sxl.cn, OC backer of babel, vuejs, webpack; kept in the ranking 2026-10-12).
  *
- * Public copy: `/denylist` · `/denylist.json` · `/denylist.md` (v2026-11-24.1).
- * v2026-11-24.1 · as of 2026-11-24
+ * Public copy: `/denylist` · `/denylist.json` · `/denylist.md` (v2026-12-07.1).
+ * v2026-12-07.1 · as of 2026-12-07
  */
 export type SpamCategory =
   | "gambling"
@@ -27,7 +27,7 @@ export type SpamCategory =
   | "adult"
   | "commercial-unrelated";
 
-export const SPAM_DENYLIST_VERSION = "2026-11-24.1";
+export const SPAM_DENYLIST_VERSION = "2026-12-07.1";
 
 /** Who flagged it: "qa" = QA sitemap review, "dev" = Dev pass, "data" = Data triage. */
 export type SpamSource = "qa" | "dev" | "data";
@@ -110,6 +110,7 @@ export const SPAM_DENYLIST: Readonly<Record<string, { category: SpamCategory; so
   "famoid": { category: "fake-engagement", source: "dev", reason: "sells followers / likes" },
   "instant-famous": { category: "fake-engagement", source: "dev", reason: "sells followers / likes" },
   "media-mister": { category: "fake-engagement", source: "dev", reason: "sells followers / likes" },
+  "metricvia": { category: "fake-engagement", source: "data", reason: "sells YouTube subscribers / views / likes / watch hours (metricvia.com)" },
   "my-social-following-is-the-1-source-for-social-media-advertising-on-all-social-networks-instagram-youtube-tiktok-facebook-twitter-x-and-spotify-join-our-500-000-clients-who-have-been-with-us-since-2007": { category: "fake-engagement", source: "dev", reason: "sells followers / likes" },
   "purchase-facebook-likes": { category: "fake-engagement", source: "qa", reason: "sells Facebook likes" },
   "sidesmedia": { category: "fake-engagement", source: "dev", reason: "sells followers / subscribers" },
