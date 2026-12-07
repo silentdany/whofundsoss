@@ -1,6 +1,6 @@
 # Spam denylist
 
-**Version** 2026-11-24.1 · as of 2026-11-24 · **114** entries
+**Version** 2026-12-07.1 · as of 2026-12-07 · **115** entries
 
 Company pages on this list are served with noindex,follow and omitted from sitemap.xml. They are left out of the ranking and the totals. Their company page still renders with the published figures, so the decision can be checked. Entries are added one by one with an explicit reason. There is no automatic heuristic.
 
@@ -10,13 +10,13 @@ Company pages on this list are served with noindex,follow and omitted from sitem
 |---|---:|
 | adult | 1 |
 | commercial-unrelated | 4 |
-| fake-engagement | 32 |
+| fake-engagement | 33 |
 | fake-reviews | 3 |
 | fake-traffic | 8 |
 | gambling | 55 |
 | link-spam | 8 |
 | piracy | 3 |
-| **Total** | **114** |
+| **Total** | **115** |
 
 ## Criteria
 
@@ -58,6 +58,7 @@ Company pages on this list are served with noindex,follow and omitted from sitem
 | `famoid` | fake-engagement | sells followers / likes |
 | `instant-famous` | fake-engagement | sells followers / likes |
 | `media-mister` | fake-engagement | sells followers / likes |
+| `metricvia` | fake-engagement | sells YouTube subscribers / views / likes / watch hours (metricvia.com) |
 | `my-social-following-is-the-1-source-for-social-media-advertising-on-all-social-networks-instagram-youtube-tiktok-facebook-twitter-x-and-spotify-join-our-500-000-clients-who-have-been-with-us-since-2007` | fake-engagement | sells followers / likes |
 | `purchase-facebook-likes` | fake-engagement | sells Facebook likes |
 | `sidesmedia` | fake-engagement | sells followers / subscribers |
