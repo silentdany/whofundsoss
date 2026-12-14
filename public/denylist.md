@@ -1,6 +1,6 @@
 # Spam denylist
 
-**Version** 2026-12-07.1 · as of 2026-12-07 · **115** entries
+**Version** 2026-12-14.1 · as of 2026-12-14 · **117** entries
 
 Company pages on this list are served with noindex,follow and omitted from sitemap.xml. They are left out of the ranking and the totals. Their company page still renders with the published figures, so the decision can be checked. Entries are added one by one with an explicit reason. There is no automatic heuristic.
 
@@ -10,13 +10,13 @@ Company pages on this list are served with noindex,follow and omitted from sitem
 |---|---:|
 | adult | 1 |
 | commercial-unrelated | 4 |
-| fake-engagement | 33 |
+| fake-engagement | 35 |
 | fake-reviews | 3 |
 | fake-traffic | 8 |
 | gambling | 55 |
 | link-spam | 8 |
 | piracy | 3 |
-| **Total** | **115** |
+| **Total** | **117** |
 
 ## Criteria
 
@@ -56,6 +56,8 @@ Company pages on this list are served with noindex,follow and omitted from sitem
 | `fameviso-buy-real-followers-likes-views` | fake-engagement | sells followers / likes |
 | `fameviso-monthly-auto-likes-automated-instagram-engagement` | fake-engagement | sells automated likes |
 | `famoid` | fake-engagement | sells followers / likes |
+| `hypenza` | fake-engagement | sells followers / likes / views on Instagram, TikTok, YouTube, X and Facebook (hypenza.com) |
+| `instaboost` | fake-engagement | sells Instagram and TikTok followers / likes / views (instaboost.me) |
 | `instant-famous` | fake-engagement | sells followers / likes |
 | `media-mister` | fake-engagement | sells followers / likes |
 | `metricvia` | fake-engagement | sells YouTube subscribers / views / likes / watch hours (metricvia.com) |
