@@ -1,17 +1,17 @@
 {
   "title": "WhoFundsOSS public spam denylist",
-  "version": "2026-12-14.1",
-  "as_of": "2026-12-14",
+  "version": "2026-12-21.1",
+  "as_of": "2026-12-21",
   "summary": "Company pages on this list are served with noindex,follow and omitted from sitemap.xml. They are left out of the ranking and the totals. Their company page still renders with the published figures, so the decision can be checked. Entries are added one by one with an explicit reason. There is no automatic heuristic.",
   "counts": {
-    "total": 117,
+    "total": 118,
     "by_category": {
       "adult": 1,
       "commercial-unrelated": 4,
       "fake-engagement": 35,
       "fake-reviews": 3,
       "fake-traffic": 8,
-      "gambling": 55,
+      "gambling": 56,
       "link-spam": 8,
       "piracy": 3
     }
@@ -421,6 +421,11 @@
       "slug": "kajino-com",
       "category": "gambling",
       "reason": "online casino"
+    },
+    {
+      "slug": "kasino-utan-svensk-licens",
+      "category": "gambling",
+      "reason": "Swedish casino affiliate guide (kasino-utan-svensk-licens.com); same OC account as excluded nettcasinobonus-com"
     },
     {
       "slug": "kasinohai-com",
