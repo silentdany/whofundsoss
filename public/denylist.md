@@ -1,6 +1,6 @@
 # Spam denylist
 
-**Version** 2026-12-14.1 · as of 2026-12-14 · **117** entries
+**Version** 2026-12-21.1 · as of 2026-12-21 · **118** entries
 
 Company pages on this list are served with noindex,follow and omitted from sitemap.xml. They are left out of the ranking and the totals. Their company page still renders with the published figures, so the decision can be checked. Entries are added one by one with an explicit reason. There is no automatic heuristic.
 
@@ -13,10 +13,10 @@ Company pages on this list are served with noindex,follow and omitted from sitem
 | fake-engagement | 35 |
 | fake-reviews | 3 |
 | fake-traffic | 8 |
-| gambling | 55 |
+| gambling | 56 |
 | link-spam | 8 |
 | piracy | 3 |
-| **Total** | **117** |
+| **Total** | **118** |
 
 ## Criteria
 
@@ -112,6 +112,7 @@ Company pages on this list are served with noindex,follow and omitted from sitem
 | `https-chicken-roadd-com` | gambling | crash gambling game |
 | `ilmaiset-pitkavetovihjeet` | gambling | betting tips / betting bonuses |
 | `kajino-com` | gambling | online casino |
+| `kasino-utan-svensk-licens` | gambling | Swedish casino affiliate guide (kasino-utan-svensk-licens.com); same OC account as excluded nettcasinobonus-com |
 | `kasinohai-com` | gambling | Finnish online casino listing |
 | `kasinosivut` | gambling | Finnish online casino listing |
 | `kasinot-fi` | gambling | Finnish online casino listing |
